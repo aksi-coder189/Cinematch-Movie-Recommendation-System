@@ -90,7 +90,7 @@ It measures the angle between two TF-IDF vectors, making it scale-invariant — 
 ```
 movie_recommender/
 │
-├── app.py              # Main Streamlit application
+├── movie.py            # Main Streamlit application
 ├── requirements.txt    # Python dependencies
 └── README.md           # This file
 ```
