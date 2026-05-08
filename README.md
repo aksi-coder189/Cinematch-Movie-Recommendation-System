@@ -33,7 +33,7 @@ pip install -r requirements.txt
 # 3. Run the app
 streamlit run app.py
 ```
-
+It run on localhost
 ---
 
 ## 🎯 Features
@@ -90,7 +90,7 @@ It measures the angle between two TF-IDF vectors, making it scale-invariant — 
 ```
 movie_recommender/
 │
-├── movie.py            # Main Streamlit application
+├── movie.py            # Main Streamlit application 
 ├── requirements.txt    # Python dependencies
 └── README.md           # This file
 ```
@@ -116,5 +116,3 @@ movie_recommender/
 - [ ] Neural Embedding-based similarity
 
 ---
-
-*Built as an internship selection project demonstrating end-to-end ML app development.*
